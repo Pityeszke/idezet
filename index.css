@@ -1,0 +1,50 @@
+*{
+    text-align: center;
+}
+h1, h3{
+    text-align: center;
+}
+#idezet_doboz{
+    border-radius: 10px;
+    background-color: lightgray;
+    padding-bottom: 20px;
+    padding: 5px;
+    width:500px;
+    height:100px;
+    margin: auto;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#szerzo{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-right: 20px;
+    font-style: italic;
+}
+#Kedvenc{
+    background-color: #ff4500;
+    border: none;
+    padding: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+}
+#kedvenc_idezetek{
+    list-style: none;
+}
+#balra_megy, #jobbra_megy{
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+#gombok{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 800px;
+    margin: auto;
+    margin-top: 10px;
+}
