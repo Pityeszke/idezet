@@ -9,7 +9,8 @@ h1, h3{
     background-color: lightgray;
     padding-bottom: 20px;
     padding: 5px;
-    width: 400px;
+    width:500px;
+    height:100px;
     margin: auto;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
