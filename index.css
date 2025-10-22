@@ -1,0 +1,21 @@
+*{
+    text-align: center;
+}
+h1, h3{
+    text-align: center;
+}
+#idezet{
+    border-radius: 10px;
+    background-color: lightgray;
+    padding-bottom: 20px;
+    padding: 5px;
+    width: 400px;
+    margin: auto;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#szerzo{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-right: 20px;
+    font-style: italic;
+}
